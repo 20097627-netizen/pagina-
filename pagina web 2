@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web - Albert Camus</title>
+    <style>
+        /* Configuración de fondo rojo y letras verdes para toda la página */
+        body {
+            background-color: red;
+            color: #00ff00; /* Verde brillante para buena visibilidad */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center; /* Centra todo el texto */
+        }
+
+        /* Estilo del título principal y encabezados */
+        h1, h2, h3 {
+            color: #00ff00;
+            margin-bottom: 10px;
+        }
+
+        .seccion-encabezado {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #00ff00;
+            padding-bottom: 15px;
+        }
+
+        /* Contenedor y estilo de la marquesina centrada */
+        .contenedor-marquesina {
+            width: 70%;
+            margin: 20px auto;
+            border: 2px dashed #00ff00;
+            padding: 10px;
+        }
+
+        marquee {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #00ff00;
+        }
+
+        /* Foto tipo carnet centrada */
+        .foto-carnet {
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            border: 3px solid #00ff00;
+            border-radius: 6px;
+            margin: 15px auto;
+            display: block;
+        }
+
+        /* Bloques de biografía y obras */
+        .bloque-contenido {
+            max-width: 700px;
+            margin: 25px auto;
+            padding: 15px;
+            border: 1px solid #00ff00;
+            border-radius: 8px;
+        }
+
+        ul {
+            list-style-position: inside; /* Centra los puntos de la lista */
+            padding: 0;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seccion-encabezado">
+        <h1>HOLA MUNDO</h1>
+        <h2>Autor: Orlando Alexander Hernandez Villegas</h2>
+        <h3>Sección: 1-3</h3>
+    </div>
+
+    <div class="contenedor-marquesina">
+        <marquee direction="down" height="120" scrollamount="4">
+            2026-CAMUS
+        </marquee>
+    </div>
+
+    <div>
+        <h3>Foto Carnet - Albert Camus</h3>
+        <img src="https://www.learnreligions.com/thmb/S5PiDDvhC6ceJMsAocWHku_kPUo=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-517257718-5a9c0ebb18ba0100378e0cd1.jpg" alt="Foto tipo carnet de Albert Camus" class="foto-carnet">
+    </div>
+
+    <div class="bloque-contenido">
+        <h2>Biografía de Albert Camus</h2>
+        <p>
+            Albert Camus (1913 - 1960) fue un célebre filósofo, novelista, dramaturgo y ensayista francés nacido en Argelia. Es una de las figuras más influyentes del pensamiento del siglo XX y del absurdismo. En 1957 fue galardonado con el Premio Nobel de Literatura. Su obra explora la búsqueda de sentido en la existencia humana, la libertad y la solidaridad.
+        </p>
+    </div>
+
+    <div class="bloque-contenido">
+        <h2>Obras Principales</h2>
+        
+        <h3>Novelas</h3>
+        <ul>
+            <li>El extranjero (1942)</li>
+            <li>La peste (1947)</li>
+            <li>La caída (1956)</li>
+            <li>El primer hombre (1994)</li>
+        </ul>
+
+        <h3>Ensayos</h3>
+        <ul>
+            <li>El mito de Sísifo (1942)</li>
+            <li>El hombre rebelde (1951)</li>
+        </ul>
+
+        <h3>Teatro</h3>
+        <ul>
+            <li>Calígula (1944)</li>
+            <li>Los justos (1949)</li>
+        </ul>
+    </div>
+
+
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Obras - Albert Camus</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #b10f0f;
+            color: #d4cece;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #c00b0b;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin: 0;
+            color: #2c3e50;
+        }
+
+        p.subtitle {
+            font-style: italic;
+            color: #666;
+        }
+
+        /* Estructura de la galería (Grid) */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Tarjetas de cada obra */
+        .tarjeta-obra {
+            background-color: #970e0e;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tarjeta-obra:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+
+        .tarjeta-obra img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .info {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .info h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.2rem;
+            color: #2c3e50;
+        }
+
+        .info p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #d6c8c8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Obras Principales de Albert Camus</h1>
+        <p class="subtitle">Galería literaria del ganador del Premio Nobel</p>
+    </header>
+
+    <main class="galeria">
+        <article class="tarjeta-obra">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.__SOU0S6GFNrolqRrKxlYQHaKq?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Portada del libro El Extranjero">
+            <div class="info">
+                <h3>El extranjero</h3>
+                <p>1942</p>
+            </div>
+        </article>
+
+        <article class="tarjeta-obra">
+            <img src="https://th.bing.com/th/id/R.c93049b52333e0edf022219f4c23f215?rik=h3tYWYX8Af3XNQ&pid=ImgRaw&r=0" alt="Portada del libro La Peste">
+            <div class="info">
+                <h3>La peste</h3>
+                <p>1947</p>
+            </div>
+        </article>
+
+        <article class="tarjeta-obra">
+            <img src="https://dojiw2m9tvv09.cloudfront.net/49532/product/el-mito-de-sisifo-albert-camus-lucemar-castellana-9789807716259899.jpg?53&time=1745725240" alt="Portada de El mito de Sísifo">
+            <div class="info">
+                <h3>El mito de Sísifo</h3>
+                <p>1942</p>
+            </div>
+        </article>
+
+        <article class="tarjeta-obra">
+            <img src="https://th.bing.com/th/id/R.7464b90ea4592f1c8c895a7d90fdf5a2?rik=VATlGKRmArOv2Q&riu=http%3a%2f%2fellector.com.pa%2fcdn%2fshop%2fproducts%2fLucemar_20-_20La_20caida_grande.jpg%3fv%3d1689261908&ehk=MoCaKhoGGip1aUbGY%2f%2fHOXL8zr5PUGd5iUq2%2fo1qzhM%3d&risl=&pid=ImgRaw&r=0" alt="Portada del libro La Caída">
+            <div class="info">
+                <h3>La caída</h3>
+                <p>1956</p>
+            </div>
+        </article>
+
+        <article class="tarjeta-obra">
+            <img src="https://0.academia-photos.com/attachment_thumbnails/79750332/mini_magick20220128-11914-15od8sc.png?1643382483" alt="Portada de El hombre rebelde">
+            <div class="info">
+                <h3>El hombre rebelde</h3>
+                <p>1951</p>
+            </div>
+        </article>
+
+        <article class="tarjeta-obra">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.ax5XEQX3x9HY7LWx9_uFFgHaLZ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Portada de la obra Calígula">
+            <div class="info">
+                <h3>Calígula</h3>
+                <p>1944</p>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
+
+
+<iframe 
+    width="560" 
+    height="315" 
+    src="https://www.bing.com/ck/a?!&&p=d7aed57f593a3f112043e4aabe7f07bbb73fdc6f836c6ccc5585321ebcec1c37JmltdHM9MTc4NDY3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3b6e6663-b76a-680c-072d-7119b68a69f5&u=a1L3ZpZGVvcy9yaXZlcnZpZXcvcmVsYXRlZHZpZGVvP3E9dmlkZW8rZGUrYWxiZXJ0K2NhbXVzJiZtaWQ9OTRFNzk1QUM3QzAwMjBGMDZBMzA5NEU3OTVBQzdDMDAyMEYwNkEzMCZjaHVybD1odHRwcyUzYSUyZiUyZnd3dy55b3V0dWJlLmNvbSUyZmNoYW5uZWwlMmZVQ0h2YmdLZmJqSzdvX2dzOUlVVVVxMVEmRk9STT1WQU1HWkM" 
+    title="Reproductor de YouTube" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+</iframe>
+
+
+
+</body>
+</html>
